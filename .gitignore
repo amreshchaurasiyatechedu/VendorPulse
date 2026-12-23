@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.py[cod]
+*.sqlite3
+backend/media/
+.pytest_cache/
+.venv/
+venv/
+node_modules/
+frontend/dist/
+analytics-service/renv/
